@@ -1,12 +1,12 @@
 {
-  "version": "0.2.14",
+  "version": "0.2.15",
   "description": "Agent-first Redmine CLI with markdown-optimized output",
   "homepage": "https://github.com/whizystems/redmine-cli",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/whizystems/redmine-cli/releases/download/v0.2.14/rdm-x86_64-pc-windows-msvc.zip",
-      "hash": "b34c96cbf573555cc83c121a4a440f185417ad8ab7b8bb54b12a85432c2985af"
+      "url": "https://github.com/whizystems/redmine-cli/releases/download/v0.2.15/rdm-x86_64-pc-windows-msvc.zip",
+      "hash": "8983b215b2e652ec1e2c686b5387823c643a59a471d35fa1e76ef74f15ee334e"
     }
   },
   "bin": "rdm.exe",
